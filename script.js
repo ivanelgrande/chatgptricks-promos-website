@@ -60,11 +60,16 @@ function renderInstagramEmbeds(links) {
   if (window.instgrm && window.instgrm.Embeds) {
     window.instgrm.Embeds.process();
   } else {
-    window.setTimeout(() => {
+    let attempts = 0;
+    const poll = window.setInterval(() => {
+      attempts++;
       if (window.instgrm && window.instgrm.Embeds) {
         window.instgrm.Embeds.process();
+        window.clearInterval(poll);
+      } else if (attempts >= 20) {
+        window.clearInterval(poll);
       }
-    }, 900);
+    }, 500);
   }
 }
 

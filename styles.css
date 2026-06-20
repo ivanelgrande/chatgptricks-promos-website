@@ -341,34 +341,6 @@ body::before {
   margin-bottom: 0.42rem;
 }
 
-.ig-controls {
-  margin-top: 0.8rem;
-  display: grid;
-  gap: 0.65rem;
-}
-
-.ig-controls textarea {
-  width: 100%;
-  border-radius: 12px;
-  border: 1px solid var(--stroke);
-  background: rgba(255, 255, 255, 0.02);
-  color: var(--text);
-  font: inherit;
-  padding: 0.75rem 0.85rem;
-  resize: vertical;
-  min-height: 96px;
-}
-
-.ig-controls textarea:focus {
-  outline: 2px solid rgba(6, 172, 129, 0.4);
-  outline-offset: 2px;
-}
-
-.ig-actions {
-  display: flex;
-  gap: 0.6rem;
-  flex-wrap: wrap;
-}
 
 .instagram-grid {
   margin-top: 1rem;
@@ -384,15 +356,6 @@ body::before {
   min-height: 140px;
 }
 
-.instagram-placeholder {
-  margin: 0;
-  color: var(--muted);
-  padding: 0.95rem;
-}
-
-.proof-note {
-  margin-top: 0.5rem;
-}
 
 .timeline {
   list-style: none;
@@ -436,12 +399,6 @@ body::before {
   color: var(--muted);
 }
 
-.package-card strong {
-  display: inline-block;
-  margin: 0.4rem 0;
-  font-size: 1.75rem;
-  color: #e6fffa;
-}
 
 .package-card ul {
   margin: 0.4rem 0 0;
@@ -508,11 +465,6 @@ body::before {
   max-width: 62ch;
 }
 
-.small-note {
-  margin-top: 0.8rem;
-  color: var(--muted);
-  font-size: 0.85rem;
-}
 
 .site-footer {
   padding: 2.8rem 0 1.4rem;

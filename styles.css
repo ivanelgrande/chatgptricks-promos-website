@@ -4,11 +4,11 @@
   --surface-2: #0f1d1b;
   --text: #e8f1ef;
   --muted: #a1b3ae;
-  --brand: #11d8b0;
-  --brand-2: #0ab596;
+  --brand: #06ac81;
+  --brand-2: #059970;
   --stroke: rgba(255, 255, 255, 0.12);
   --radius: 18px;
-  --shadow-lg: 0 20px 70px rgba(4, 191, 154, 0.24);
+  --shadow-lg: 0 20px 70px rgba(6, 172, 129, 0.24);
 }
 
 * {
@@ -46,9 +46,9 @@ body::before {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(circle at 20% 20%, rgba(24, 255, 212, 0.18), transparent 24%),
-    radial-gradient(circle at 80% 34%, rgba(10, 200, 160, 0.14), transparent 25%),
-    radial-gradient(circle at 50% 90%, rgba(24, 255, 212, 0.1), transparent 32%);
+    radial-gradient(circle at 20% 20%, rgba(6, 172, 129, 0.18), transparent 24%),
+    radial-gradient(circle at 80% 34%, rgba(6, 172, 129, 0.14), transparent 25%),
+    radial-gradient(circle at 50% 90%, rgba(6, 172, 129, 0.1), transparent 32%);
   filter: blur(8px);
   animation: drift 18s ease-in-out infinite alternate;
 }
@@ -141,11 +141,11 @@ body::before {
 .btn-primary {
   background: linear-gradient(95deg, var(--brand), var(--brand-2));
   color: #02241d;
-  box-shadow: 0 8px 26px rgba(17, 216, 176, 0.25);
+  box-shadow: 0 8px 26px rgba(6, 172, 129, 0.25);
 }
 
 .btn-primary:hover {
-  box-shadow: 0 12px 32px rgba(17, 216, 176, 0.4);
+  box-shadow: 0 12px 32px rgba(6, 172, 129, 0.4);
 }
 
 .btn-ghost {
@@ -169,7 +169,7 @@ body::before {
 .pill {
   display: inline-flex;
   margin: 0 0 1rem;
-  border: 1px solid rgba(17, 216, 176, 0.4);
+  border: 1px solid rgba(6, 172, 129, 0.4);
   color: #a9f8e8;
   border-radius: 999px;
   padding: 0.35rem 0.8rem;
@@ -189,7 +189,7 @@ body::before {
 
 .hero h1 span {
   color: var(--brand);
-  text-shadow: 0 0 20px rgba(17, 216, 176, 0.45);
+  text-shadow: 0 0 20px rgba(6, 172, 129, 0.45);
 }
 
 .hero-sub {
@@ -233,7 +233,7 @@ body::before {
 
 .hero-panel {
   background: linear-gradient(160deg, rgba(13, 23, 22, 0.96), rgba(5, 10, 9, 0.96));
-  border: 1px solid rgba(17, 216, 176, 0.2);
+  border: 1px solid rgba(6, 172, 129, 0.2);
   border-radius: var(--radius);
   padding: 1.2rem 1.15rem;
   box-shadow: var(--shadow-lg);
@@ -341,34 +341,6 @@ body::before {
   margin-bottom: 0.42rem;
 }
 
-.ig-controls {
-  margin-top: 0.8rem;
-  display: grid;
-  gap: 0.65rem;
-}
-
-.ig-controls textarea {
-  width: 100%;
-  border-radius: 12px;
-  border: 1px solid var(--stroke);
-  background: rgba(255, 255, 255, 0.02);
-  color: var(--text);
-  font: inherit;
-  padding: 0.75rem 0.85rem;
-  resize: vertical;
-  min-height: 96px;
-}
-
-.ig-controls textarea:focus {
-  outline: 2px solid rgba(17, 216, 176, 0.4);
-  outline-offset: 2px;
-}
-
-.ig-actions {
-  display: flex;
-  gap: 0.6rem;
-  flex-wrap: wrap;
-}
 
 .instagram-grid {
   margin-top: 1rem;
@@ -384,15 +356,6 @@ body::before {
   min-height: 140px;
 }
 
-.instagram-placeholder {
-  margin: 0;
-  color: var(--muted);
-  padding: 0.95rem;
-}
-
-.proof-note {
-  margin-top: 0.5rem;
-}
 
 .timeline {
   list-style: none;
@@ -436,12 +399,6 @@ body::before {
   color: var(--muted);
 }
 
-.package-card strong {
-  display: inline-block;
-  margin: 0.4rem 0;
-  font-size: 1.75rem;
-  color: #e6fffa;
-}
 
 .package-card ul {
   margin: 0.4rem 0 0;
@@ -454,14 +411,14 @@ body::before {
 }
 
 .package-card.featured {
-  border-color: rgba(17, 216, 176, 0.5);
+  border-color: rgba(6, 172, 129, 0.5);
   box-shadow: var(--shadow-lg);
 }
 
 .mini-pill {
   margin: 0 0 0.4rem;
   display: inline-flex;
-  border: 1px solid rgba(17, 216, 176, 0.45);
+  border: 1px solid rgba(6, 172, 129, 0.45);
   border-radius: 999px;
   color: #b7f8ea;
   padding: 0.2rem 0.65rem;
@@ -495,7 +452,7 @@ body::before {
 .contact-card {
   padding: 1.2rem;
   background:
-    linear-gradient(150deg, rgba(17, 216, 176, 0.14), transparent 45%),
+    linear-gradient(150deg, rgba(6, 172, 129, 0.14), transparent 45%),
     linear-gradient(160deg, rgba(10, 16, 15, 0.95), rgba(8, 13, 12, 0.75));
 }
 
@@ -508,11 +465,6 @@ body::before {
   max-width: 62ch;
 }
 
-.small-note {
-  margin-top: 0.8rem;
-  color: var(--muted);
-  font-size: 0.85rem;
-}
 
 .site-footer {
   padding: 2.8rem 0 1.4rem;
